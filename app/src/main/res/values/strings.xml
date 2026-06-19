@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Katalog Bunga</string>
+
+    <string name="gambar">Gambar %1$s</string>
+    <string name="error">Gagal memuat data... koneksi error</string>
+    <string name="try_again">Coba lagi</string>
+
+    <string name="profil">Profil</string>
+    <string name="tutup">Tutup</string>
+    <string name="logout">Logout</string>
+
+    <string name="tambah_bunga">Tambah Bunga</string>
+
+    <string name="nama">Nama Bunga</string>
+    <string name="deskripsi">Deskripsi</string>
+    <string name="harga">Harga</string>
+
+    <string name="batal">Batal</string>
+    <string name="simpan">Simpan</string>
+</resources>
